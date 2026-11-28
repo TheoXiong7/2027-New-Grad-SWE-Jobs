@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-11-28 02:37 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-11-28 12:53 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,299 open roles** from **739 companies**, **299** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,275 open roles** from **739 companies**, **297** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1013,7 +1013,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Leidos](https://swejoblists.com/company/leidos?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Entry Level Software Tester](https://swejoblists.com/jobs/entry-level-software-tester-leidos-48935?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Huntsville | 🔴 No | Nov 5 |
 | [Intel](https://swejoblists.com/company/intel?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Cloud Software Development Engineer](https://swejoblists.com/jobs/cloud-software-development-engineer-intel-48934?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Hillsboro | 🟡 Likely | Nov 5 |
 
-Showing the first 1,000 of 2,299 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,299 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,275 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,275 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
