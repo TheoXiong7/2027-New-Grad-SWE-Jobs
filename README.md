@@ -1,17 +1,20 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-04 06:49 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-04 16:54 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 573 of 2,165 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **254 companies**, **45** added in the last 7 days. The other 1,592 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 576 of 2,153 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **255 companies**, **48** added in the last 7 days. The other 1,577 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Proximate Technologies](https://swejoblists.com/company/proximate-technologies?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Data engineer](https://swejoblists.com/jobs/data-engineer-proximate-technologies-52139?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Houston, TX, United States | 🟡 Likely | 0d |
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full time)](https://swejoblists.com/jobs/java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-syncreon-consulting-52137?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 0d |
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full time)](https://swejoblists.com/jobs/java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-syncreon-consulting-52128?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 0d |
 | [Visa](https://swejoblists.com/company/visa?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Oracle ERP - Junior level](https://swejoblists.com/jobs/software-engineer-oracle-erp-junior-level-visa-52104?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Austin | 🟡 Likely | 0d |
 | [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full time)](https://swejoblists.com/jobs/java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-syncreon-consulting-52074?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 1d |
 | [Garmin](https://swejoblists.com/company/garmin?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-garmin-52046?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Olathe | 🟡 Likely | 1d |
