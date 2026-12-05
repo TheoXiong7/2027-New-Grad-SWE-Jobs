@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-05 10:34 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-05 20:21 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,123 open roles** from **725 companies**, **241** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,109 open roles** from **719 companies**, **234** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1013,7 +1013,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Salesforce](https://swejoblists.com/company/salesforce?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer New Grad](https://swejoblists.com/jobs/software-engineer-new-grad-salesforce-49463?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 7 locationsPalo Alto | 🟡 Likely | Nov 11 |
 | [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Application Engineer (m/f/d)](https://swejoblists.com/jobs/junior-application-engineer-m-f-d-bosch-49457?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Nonantola, Emilia-Romagna, Italy | 🟠 Unlikely | Nov 11 |
 
-Showing the first 1,000 of 2,123 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,123 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,109 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,109 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
