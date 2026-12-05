@@ -1,17 +1,18 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-05 00:52 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-05 10:34 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,131 open roles** from **726 companies**, **252** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,123 open roles** from **725 companies**, **241** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [SBT Global](https://swejoblists.com/company/sbt-global?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Cloud Administrator (Bilingual – Korean)](https://swejoblists.com/jobs/cloud-administrator-bilingual-korean-sbt-global-52238?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Irvine, CA, United States | 🟠 Unlikely | 0d |
 | [Affirm](https://swejoblists.com/company/affirm?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1 - Backend](https://swejoblists.com/jobs/software-engineer-1-backend-affirm-52223?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote in USA | 🟡 Likely | 0d |
 | [Affirm](https://swejoblists.com/company/affirm?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1 - Backend](https://swejoblists.com/jobs/software-engineer-1-backend-affirm-52222?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote in Canada | 🟠 Unlikely | 0d |
 | [H-E-B](https://swejoblists.com/company/h-e-b?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-h-e-b-52212?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Austin | 🟠 Unlikely | 1d |
@@ -1011,9 +1012,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Salesforce](https://swejoblists.com/company/salesforce?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineering AMTS New Grad](https://swejoblists.com/jobs/software-engineering-amts-new-grad-salesforce-49464?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 7 locationsPalo Alto | 🟡 Likely | Nov 11 |
 | [Salesforce](https://swejoblists.com/company/salesforce?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer New Grad](https://swejoblists.com/jobs/software-engineer-new-grad-salesforce-49463?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 7 locationsPalo Alto | 🟡 Likely | Nov 11 |
 | [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Application Engineer (m/f/d)](https://swejoblists.com/jobs/junior-application-engineer-m-f-d-bosch-49457?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Nonantola, Emilia-Romagna, Italy | 🟠 Unlikely | Nov 11 |
-| [SharkNinja](https://swejoblists.com/company/sharkninja?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Forward Deployed Engineer - Entry Level](https://swejoblists.com/jobs/forward-deployed-engineer-entry-level-sharkninja-49456?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Needham, MA, United States | 🟡 Likely | Nov 11 |
 
-Showing the first 1,000 of 2,131 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,131 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,123 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,123 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
