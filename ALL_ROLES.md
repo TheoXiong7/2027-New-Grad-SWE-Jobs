@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-06 03:10 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-06 13:17 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,105 open roles** from **712 companies**, **287** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,099 open roles** from **711 companies**, **287** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1013,7 +1013,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [XMSTART](https://swejoblists.com/company/xmstart?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Expert](https://swejoblists.com/jobs/software-expert-xmstart-49942?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chantilly | 🔴 No | Nov 11 |
 | [Tandem Diabetes Care](https://swejoblists.com/company/tandem-diabetes-care?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Test Engineer I - Systems Test](https://swejoblists.com/jobs/software-test-engineer-i-systems-test-tandem-diabetes-care-49941?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | California | 🔴 No | Nov 11 |
 
-Showing the first 1,000 of 2,105 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,105 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,099 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,099 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 

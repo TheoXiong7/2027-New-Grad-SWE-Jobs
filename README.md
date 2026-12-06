@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-06 03:10 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-06 13:17 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 574 of 2,105 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **250 companies**, **89** added in the last 7 days. The other 1,531 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 572 of 2,099 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **248 companies**, **89** added in the last 7 days. The other 1,527 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -352,8 +352,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Ande](https://swejoblists.com/company/ande?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer – Early Career - AI](https://swejoblists.com/jobs/software-engineer-early-career-ai-ande-49263?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | NYC | 🟡 Likely | Nov 7 |
 | [Keyfactor](https://swejoblists.com/company/keyfactor?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Software Engineer](https://swejoblists.com/jobs/associate-software-engineer-keyfactor-49054?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - USA | 🟡 Likely | Nov 7 |
 | [Engine](https://swejoblists.com/company/engine?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - GTM Engineering](https://swejoblists.com/jobs/software-engineer-gtm-engineering-engine-49053?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - USA | 🟡 Likely | Nov 7 |
-| [ASM International](https://swejoblists.com/company/asm-international?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer – Early Career](https://swejoblists.com/jobs/software-engineer-early-career-asm-international-50876?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Phoenix | 🟡 Likely | Nov 7 |
-| [AbbVie](https://swejoblists.com/company/abbvie?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Software Engineer 1](https://swejoblists.com/jobs/associate-software-engineer-1-abbvie-49013?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | North Chicago | 🟡 Likely | Nov 7 |
 | [neurohire.ai](https://swejoblists.com/company/neurohire-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Data Scientist](https://swejoblists.com/jobs/data-scientist-neurohire-ai-48829?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | United States | 🟡 Likely | Nov 6 |
 | [CrossCountry Consulting](https://swejoblists.com/company/crosscountry-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Business Intelligence Engineer](https://swejoblists.com/jobs/business-intelligence-engineer-crosscountry-consulting-48879?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | McLean, VA | 🟡 Likely | Nov 5 |
 | [neurohire.ai](https://swejoblists.com/company/neurohire-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Site Reliability Engineer](https://swejoblists.com/jobs/site-reliability-engineer-neurohire-ai-48690?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | United States | 🟡 Likely | Nov 5 |
