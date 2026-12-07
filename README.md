@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-07 03:21 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-07 15:04 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 567 of 2,082 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **91** added in the last 7 days. The other 1,515 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 568 of 2,102 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **247 companies**, **91** added in the last 7 days. The other 1,534 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -537,6 +537,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Palantir](https://swejoblists.com/company/palantir?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Forward Deployed Software Engineer, New Grad - Commercial](https://swejoblists.com/jobs/forward-deployed-software-engineer-new-grad-commercial-palantir-43369?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY | 🟡 Likely | Jun 13 |
 | [Verkada](https://swejoblists.com/company/verkada?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer, Platform Infrastructure](https://swejoblists.com/jobs/software-engineer-platform-infrastructure-verkada-44628?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Mateo, CA United States | 🟢 Yes | Jun 9 |
 | [N1](https://swejoblists.com/company/n1?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [New Grad Software Engineer (Backend Rust)](https://swejoblists.com/jobs/new-grad-software-engineer-backend-rust-n1-43419?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | Jun 5 |
+| [SZNS Solutions](https://swejoblists.com/company/szns-solutions?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer](https://swejoblists.com/jobs/software-engineer-szns-solutions-42725?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Reston, Virginia, United States | 🟡 Likely | Apr 2 |
 | [Wonderschool](https://swejoblists.com/company/wonderschool?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Early Career Software Engineer – Applied AI](https://swejoblists.com/jobs/early-career-software-engineer-applied-ai-wonderschool-44691?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Feb 10 |
 | [Old Mission](https://swejoblists.com/company/old-mission?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Quantitative Researcher (Ph.D.)](https://swejoblists.com/jobs/junior-quantitative-researcher-ph-d-old-mission-47356?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, IL | 🟡 Likely | Dec 24 |
 | [Squarepoint Capital](https://swejoblists.com/company/squarepoint-capital?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Platform Specialist](https://swejoblists.com/jobs/junior-platform-specialist-squarepoint-capital-44439?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Montreal, London, Singapore, Warsaw, Houston | 🟡 Likely | Aug 8 |
