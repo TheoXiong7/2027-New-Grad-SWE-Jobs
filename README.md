@@ -1,17 +1,20 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-08 04:58 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-08 18:07 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 574 of 2,131 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **248 companies**, **92** added in the last 7 days. The other 1,557 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 577 of 2,147 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **249 companies**, **91** added in the last 7 days. The other 1,570 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Nike](https://swejoblists.com/company/nike?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-nike-52519?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Beaverton | 🟡 Likely | 0d |
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full time)](https://swejoblists.com/jobs/java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-syncreon-consulting-52517?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 0d |
+| [Dell Technologies](https://swejoblists.com/company/dell-technologies?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-dell-technologies-52482?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Hopkinton | 🟡 Likely | 0d |
 | [Elevate Semiconductor](https://swejoblists.com/company/elevate-semiconductor?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Product Engineer](https://swejoblists.com/jobs/product-engineer-elevate-semiconductor-52403?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Diego, California, United States | 🟡 Likely | 1d |
 | [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full time)](https://swejoblists.com/jobs/java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-syncreon-consulting-52373?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 1d |
 | [Hewlett Packard Enterprise](https://swejoblists.com/company/hewlett-packard-enterprise?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Cloud Software Developer](https://swejoblists.com/jobs/cloud-software-developer-hewlett-packard-enterprise-52470?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Sunnyvale | 🟡 Likely | 2d |
