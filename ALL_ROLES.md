@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-13 06:22 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-13 23:43 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,045 open roles** from **687 companies**, **310** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,035 open roles** from **685 companies**, **306** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1015,7 +1015,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Adler & Allan](https://swejoblists.com/company/adler-allan?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Civils Drainage Engineer](https://swejoblists.com/jobs/civils-drainage-engineer-adler-allan-50307?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Rochford, England, United Kingdom | 🟠 Unlikely | Nov 18 |
 | [Adler & Allan](https://swejoblists.com/company/adler-allan?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Civils Drainage Engineer](https://swejoblists.com/jobs/civils-drainage-engineer-adler-allan-50306?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chelmsford, England, United Kingdom | 🟠 Unlikely | Nov 18 |
 
-Showing the first 1,000 of 2,045 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,045 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,035 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,035 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
