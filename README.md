@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-16 05:52 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-16 17:02 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 536 of 2,085 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **250 companies**, **59** added in the last 7 days. The other 1,549 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 542 of 2,139 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **251 companies**, **64** added in the last 7 days. The other 1,597 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,12 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Infrastructure Solutions Engineering (AI & Automation)](https://swejoblists.com/jobs/infrastructure-solutions-engineering-ai-automation-syncreon-consulting-53562?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 0d |
+| [MongoDB](https://swejoblists.com/company/mongodb?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 2 - Atlas Growth Partner Integrations](https://swejoblists.com/jobs/software-engineer-2-atlas-growth-partner-integrations-mongodb-53501?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | 0d |
+| [GitHub](https://swejoblists.com/company/github?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I - Managed Identity](https://swejoblists.com/jobs/software-engineer-i-managed-identity-github-53489?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - USA | 🟡 Likely | 0d |
+| [Nordson](https://swejoblists.com/company/nordson?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I](https://swejoblists.com/jobs/software-engineer-i-nordson-53518?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | California | 🟡 Likely | 1d |
+| [MiniMed](https://swejoblists.com/company/minimed?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I - Mobile Apps](https://swejoblists.com/jobs/software-engineer-i-mobile-apps-minimed-53516?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Diego | 🟡 Likely | 1d |
+| [KLA](https://swejoblists.com/company/kla?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Full Stack Software Engineer](https://swejoblists.com/jobs/full-stack-software-engineer-kla-53515?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Ann Arbor | 🟡 Likely | 1d |
 | [MongoDB](https://swejoblists.com/company/mongodb?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 2, Atlas Growth Partner Integrations](https://swejoblists.com/jobs/software-engineer-2-atlas-growth-partner-integrations-mongodb-53426?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | 1d |
 | [Nordson](https://swejoblists.com/company/nordson?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-nordson-53416?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Carlsbad | 🟡 Likely | 1d |
 | [MiniMed](https://swejoblists.com/company/minimed?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1 - Mobile Apps](https://swejoblists.com/jobs/software-engineer-1-mobile-apps-minimed-53387?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Diego | 🟡 Likely | 1d |
