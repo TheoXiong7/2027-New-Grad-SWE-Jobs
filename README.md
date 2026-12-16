@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-16 17:02 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-16 23:57 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 542 of 2,139 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **251 companies**, **64** added in the last 7 days. The other 1,597 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 545 of 2,159 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **253 companies**, **67** added in the last 7 days. The other 1,614 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,9 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [McDonald's](https://swejoblists.com/company/mcdonalds?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-mcdonald-s-53627?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago | 🟡 Likely | 0d |
+| [Accelya](https://swejoblists.com/company/accelya?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Cloud Engineer - NDC-MAR AWS Platform Operations](https://swejoblists.com/jobs/cloud-engineer-ndc-mar-aws-platform-operations-accelya-53605?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - Hawaii | 🟡 Likely | 0d |
+| [neurohire.ai](https://swejoblists.com/company/neurohire-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [AI & ML Engineer](https://swejoblists.com/jobs/ai-ml-engineer-neurohire-ai-53592?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | United States | 🟡 Likely | 0d |
 | [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Infrastructure Solutions Engineering (AI & Automation)](https://swejoblists.com/jobs/infrastructure-solutions-engineering-ai-automation-syncreon-consulting-53562?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 0d |
 | [MongoDB](https://swejoblists.com/company/mongodb?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 2 - Atlas Growth Partner Integrations](https://swejoblists.com/jobs/software-engineer-2-atlas-growth-partner-integrations-mongodb-53501?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | 0d |
 | [GitHub](https://swejoblists.com/company/github?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I - Managed Identity](https://swejoblists.com/jobs/software-engineer-i-managed-identity-github-53489?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - USA | 🟡 Likely | 0d |
