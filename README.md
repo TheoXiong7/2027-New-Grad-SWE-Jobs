@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-17 05:40 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-17 12:51 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 522 of 2,113 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **251 companies**, **53** added in the last 7 days. The other 1,591 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 521 of 2,113 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **251 companies**, **53** added in the last 7 days. The other 1,592 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -297,7 +297,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Garmin](https://swejoblists.com/company/garmin?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 2 - iOS or Web Development](https://swejoblists.com/jobs/software-engineer-2-ios-or-web-development-garmin-50401?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chanhassen | 🟡 Likely | Nov 18 |
 | [Twitch](https://swejoblists.com/company/twitch?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I - Commerce](https://swejoblists.com/jobs/software-engineer-i-commerce-twitch-50392?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Nov 18 |
 | [Amazon](https://swejoblists.com/company/amazon?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Development Engineer - ROBOTICS - 2027](https://swejoblists.com/jobs/software-development-engineer-robotics-2027-amazon-50391?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Austin | 🟡 Likely | Nov 18 |
-| [Northwestern Mutual](https://swejoblists.com/company/northwestern-mutual?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-northwestern-mutual-51501?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Milwaukee | 🟡 Likely | Nov 18 |
 | [Kira Learning](https://swejoblists.com/company/kira-learning?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer Entry Level](https://swejoblists.com/jobs/software-engineer-entry-level-kira-learning-50875?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | SFNYC | 🟡 Likely | Nov 18 |
 | [Kira](https://swejoblists.com/company/kira?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer (Entry Level)](https://swejoblists.com/jobs/software-engineer-entry-level-kira-50495?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York or San Francisco | 🟡 Likely | Nov 18 |
 | [Bask](https://swejoblists.com/company/bask?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Implementation Engineer](https://swejoblists.com/jobs/junior-implementation-engineer-bask-50190?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | United States | 🟡 Likely | Nov 17 |
