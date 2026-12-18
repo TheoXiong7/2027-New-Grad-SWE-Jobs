@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-18 05:07 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-18 12:31 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,097 open roles** from **695 companies**, **349** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,091 open roles** from **692 companies**, **317** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Sportradar](https://swejoblists.com/company/sportradar?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Java Software Engineer](https://swejoblists.com/jobs/junior-java-software-engineer-sportradar-53834?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Wroclaw, , Poland | 🟠 Unlikely | 0d |
+| [Sika](https://swejoblists.com/company/sika?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Project Engineer (m/w/d) für den Technical Service](https://swejoblists.com/jobs/junior-project-engineer-m-w-d-fur-den-technical-service-sika-53812?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Hamburg, HH, Germany | 🟠 Unlikely | 0d |
 | [InstaLILY](https://swejoblists.com/company/instalily?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-instalily-53806?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Toronto | 🟠 Unlikely | 0d |
 | [Sutherland](https://swejoblists.com/company/sutherland?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [AI - Voice solutions Engineer](https://swejoblists.com/jobs/ai-voice-solutions-engineer-sutherland-53787?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Bogotá, Bogota, Colombia | 🟠 Unlikely | 1d |
 | [Hermeus](https://swejoblists.com/company/hermeus?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Cybersecurity Analyst](https://swejoblists.com/jobs/cybersecurity-analyst-hermeus-53786?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Los Angeles, CA | 🔴 No | 1d |
@@ -1012,10 +1014,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Northrop Grumman](https://swejoblists.com/company/northrop-grumman?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [2027 Associate Software Engineer / Software Engineer - Colorado Springs CO](https://swejoblists.com/jobs/2027-associate-software-engineer-software-engineer-colorado-springs-co-northrop-grumman-51217?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Colorado Springs | 🔴 No | Nov 23 |
 | [Kodiak Robotics](https://swejoblists.com/company/kodiak-robotics?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Quality Simulation Specialist](https://swejoblists.com/jobs/software-quality-simulation-specialist-kodiak-robotics-51216?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Mountain View | 🟢 Yes | Nov 23 |
 | [Inductive Automation](https://swejoblists.com/company/inductive-automation?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Solutions Engineer I - Hybrid](https://swejoblists.com/jobs/software-solutions-engineer-i-hybrid-inductive-automation-51215?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Folsom | 🔴 No | Nov 23 |
-| [Evertz](https://swejoblists.com/company/evertz?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Embedded Software Engineer - Pittsburgh](https://swejoblists.com/jobs/embedded-software-engineer-pittsburgh-evertz-51214?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Pittsburgh | 🔴 No | Nov 23 |
-| [Enterprise](https://swejoblists.com/company/enterprise?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Engineer 1 - Software - Revenue Management](https://swejoblists.com/jobs/engineer-1-software-revenue-management-enterprise-51213?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | St. Louis | 🔴 No | Nov 23 |
 
-Showing the first 1,000 of 2,097 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,097 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,091 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,091 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
