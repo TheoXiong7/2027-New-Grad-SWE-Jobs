@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-18 18:48 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-18 23:37 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 531 of 2,116 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **254 companies**, **64** added in the last 7 days. The other 1,585 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 533 of 2,132 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **255 companies**, **62** added in the last 7 days. The other 1,599 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Mastercard](https://swejoblists.com/company/mastercard?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-mastercard-53919?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | O'Fallon | 🟡 Likely | 0d |
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Data Platform Engineer - (MinIO)](https://swejoblists.com/jobs/data-platform-engineer-minio-syncreon-consulting-53904?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Plano, TX, United States | 🟡 Likely | 0d |
 | [Triumph Arcade](https://swejoblists.com/company/triumph-arcade?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Operations Technology & Automation](https://swejoblists.com/jobs/software-engineer-operations-technology-automation-triumph-arcade-53879?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | 0d |
 | [Evio](https://swejoblists.com/company/evio?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate AI Software Engineer](https://swejoblists.com/jobs/associate-ai-software-engineer-evio-53875?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - USA | 🟡 Likely | 0d |
 | [Etched](https://swejoblists.com/company/etched?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Accelerator Software Engineer - Diagnostics and Debug](https://swejoblists.com/jobs/accelerator-software-engineer-diagnostics-and-debug-etched-53874?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Jose | 🟡 Likely | 0d |
