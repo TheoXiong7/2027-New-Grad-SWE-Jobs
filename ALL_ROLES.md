@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-19 04:58 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-19 11:53 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,086 open roles** from **692 companies**, **343** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,080 open roles** from **690 companies**, **341** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Qube Research & Technologies](https://swejoblists.com/company/qube-research-technologies?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Machine Learning Research Scientist](https://swejoblists.com/jobs/machine-learning-research-scientist-qube-research-technologies-53981?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | London | 🟠 Unlikely | 0d |
 | [City of San Francisco](https://swejoblists.com/company/city-of-san-francisco?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Stationary Engineer, Sewage Plant (TPV 7372) (SFO) (160266)](https://swejoblists.com/jobs/stationary-engineer-sewage-plant-tpv-7372-sfo-160266-city-of-san-francisco-53980?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco, CALIFORNIA, United States | 🟠 Unlikely | 0d |
 | [GM Financial](https://swejoblists.com/company/gm-financial?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Development Engineer 1 - Multiple Teams](https://swejoblists.com/jobs/software-development-engineer-1-multiple-teams-gm-financial-53973?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Irving | 🔴 No | 0d |
 | [Jack Henry](https://swejoblists.com/company/jack-henry?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer Early Career](https://swejoblists.com/jobs/software-engineer-early-career-jack-henry-53957?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Monett | 🔴 No | 0d |
@@ -960,6 +961,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Wavestone](https://swejoblists.com/company/wavestone?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Cloud & IA - Consultant·e Junior en Transformation Digitale – CDI](https://swejoblists.com/jobs/cloud-ia-consultante-junior-en-transformation-digitale-cdi-wavestone-51327?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Paris, Île-de-France, France | 🟠 Unlikely | Nov 26 |
 | [AECOM](https://swejoblists.com/company/aecom?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Engineer - Bridges & Structures (Asystent Projektanta Mostów i Konstrukcji)](https://swejoblists.com/jobs/junior-engineer-bridges-structures-asystent-projektanta-mostow-i-konstrukcji-aecom-51326?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Warszawa, , Poland | 🟠 Unlikely | Nov 26 |
 | [AECOM](https://swejoblists.com/company/aecom?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Engineer - Bridges & Structures (Asystent Projektanta Mostów i Konstrukcji)](https://swejoblists.com/jobs/junior-engineer-bridges-structures-asystent-projektanta-mostow-i-konstrukcji-aecom-51325?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Kraków, Lesser Poland Voivodeship, Poland | 🟠 Unlikely | Nov 26 |
+| [Freetrade](https://swejoblists.com/company/freetrade?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior iOS Engineer](https://swejoblists.com/jobs/junior-ios-engineer-freetrade-53982?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | London | 🟠 Unlikely | Nov 25 |
 | [XPENG](https://swejoblists.com/company/xpeng?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Computing Platform - New Graduate](https://swejoblists.com/jobs/software-engineer-computing-platform-new-graduate-xpeng-51421?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Santa Clara | 🟡 Likely | Nov 25 |
 | [Vestwell](https://swejoblists.com/company/vestwell?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate - Software Engineer](https://swejoblists.com/jobs/associate-software-engineer-vestwell-51420?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | Nov 25 |
 | [Veeva Systems](https://swejoblists.com/company/veeva-systems?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Software Engineer - 2027 Start Dates](https://swejoblists.com/jobs/associate-software-engineer-2027-start-dates-veeva-systems-51419?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Raleigh | 🟡 Likely | Nov 25 |
@@ -1012,10 +1014,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Belay Technologies](https://swejoblists.com/company/belay-technologies?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-belay-technologies-51425?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Fort Meade | 🔴 No | Nov 24 |
 | [Belay Technologies](https://swejoblists.com/company/belay-technologies?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-belay-technologies-51424?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Fort Meade | 🔴 No | Nov 24 |
 | [Belay Technologies](https://swejoblists.com/company/belay-technologies?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-belay-technologies-51423?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Fort Meade | 🔴 No | Nov 24 |
-| [Allegion](https://swejoblists.com/company/allegion?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Systems Engineer - Indianapolis - IN or Denver - CO](https://swejoblists.com/jobs/software-systems-engineer-indianapolis-in-or-denver-co-allegion-51422?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Golden | 🔴 No | Nov 24 |
-| [Amazon](https://swejoblists.com/company/amazon?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Dev Engineer III - AMZ10564023](https://swejoblists.com/jobs/software-dev-engineer-iii-amz10564023-amazon-51395?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Arlington | 🟡 Likely | Nov 24 |
 
-Showing the first 1,000 of 2,086 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,086 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,080 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,080 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
