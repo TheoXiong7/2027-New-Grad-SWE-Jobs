@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-19 16:56 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-19 21:10 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 516 of 2,095 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **248 companies**, **66** added in the last 7 days. The other 1,579 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 515 of 2,091 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **248 companies**, **66** added in the last 7 days. The other 1,576 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -434,7 +434,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Freeform](https://swejoblists.com/company/freeform?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Materials Engineer (New Grad December 2026)](https://swejoblists.com/jobs/materials-engineer-new-grad-december-2026-freeform-43260?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Los Angeles, CA (On-site) | 🟡 Likely | Aug 7 |
 | [Freeform](https://swejoblists.com/company/freeform?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Additive Engineer (New Grad December 2026)](https://swejoblists.com/jobs/additive-engineer-new-grad-december-2026-freeform-43256?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Los Angeles, CA (On-site) | 🟡 Likely | Aug 7 |
 | [Nooks](https://swejoblists.com/company/nooks?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer, New Grad](https://swejoblists.com/jobs/software-engineer-new-grad-nooks-43453?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Aug 5 |
-| [Belvedere Trading](https://swejoblists.com/company/belvedere-trading?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Quantitative Trader - Entry Level 2027](https://swejoblists.com/jobs/quantitative-trader-entry-level-2027-belvedere-trading-42401?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, Illinois | 🟡 Likely | Aug 4 |
 | [Chicago Trading Company](https://swejoblists.com/company/chicago-trading-company?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Engineer - 2027 Start](https://swejoblists.com/jobs/associate-engineer-2027-start-chicago-trading-company-42873?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, IL; New York, NY | 🟡 Likely | Aug 3 |
 | [Ema](https://swejoblists.com/company/ema?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [AI Resident](https://swejoblists.com/jobs/ai-resident-ema-50489?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco Bay Area | 🟡 Likely | Jul 31 |
 | [Chicago Trading Company](https://swejoblists.com/company/chicago-trading-company?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Engineer - 2027 Start](https://swejoblists.com/jobs/associate-engineer-2027-start-chicago-trading-company-42867?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, IL; New York, NY | 🟡 Likely | Jul 31 |
