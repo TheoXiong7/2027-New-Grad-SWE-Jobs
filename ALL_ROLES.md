@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-20 14:24 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-20 19:57 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,028 open roles** from **676 companies**, **343** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,015 open roles** from **675 companies**, **345** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [GDIT](https://swejoblists.com/company/gdit?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Applications Developer - Palantir](https://swejoblists.com/jobs/software-applications-developer-palantir-gdit-54044?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Falls Church | 🔴 No | 0d |
+| [GDIT](https://swejoblists.com/company/gdit?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Applications Developer - Palantir](https://swejoblists.com/jobs/software-applications-developer-palantir-gdit-54043?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Falls Church | 🔴 No | 0d |
 | [VAST Data](https://swejoblists.com/company/vast-data?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - vForce VMS](https://swejoblists.com/jobs/software-engineer-vforce-vms-vast-data-54027?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | North Carolina | 🟡 Likely | 1d |
 | [VAST Data](https://swejoblists.com/company/vast-data?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - vForce - Control & Platform - RTP](https://swejoblists.com/jobs/software-engineer-vforce-control-platform-rtp-vast-data-54026?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | North Carolina | 🟡 Likely | 1d |
 | [SteerBridge](https://swejoblists.com/company/steerbridge?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-steerbridge-54025?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Vienna | 🔴 No | 1d |
@@ -1012,10 +1014,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Harvard University](https://swejoblists.com/company/harvard-university?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Research Associate - Data Science and AI for Leaders](https://swejoblists.com/jobs/research-associate-data-science-and-ai-for-leaders-harvard-university-51272?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Boston, MA, United States | 🔴 No | Nov 25 |
 | [Boyd Gaming](https://swejoblists.com/company/boyd-gaming?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Casino Maintenance Engineer - FT](https://swejoblists.com/jobs/casino-maintenance-engineer-ft-boyd-gaming-51271?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | King of Prussia, PA, United States | 🟠 Unlikely | Nov 25 |
 | [Arista Networks](https://swejoblists.com/company/arista-networks?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Full Stack Application Developer](https://swejoblists.com/jobs/full-stack-application-developer-arista-networks-51269?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Cary, NC, United States | 🔴 No | Nov 25 |
-| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [ServiceNow Engineering - CMDB (Configuration Management Database) - W](https://swejoblists.com/jobs/servicenow-engineering-cmdb-configuration-management-database-w-syncreon-consulting-51265?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Pittsburgh, PA, United States | 🟡 Likely | Nov 25 |
-| [Harvard University](https://swejoblists.com/company/harvard-university?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Research Associate, Laboratory for Innovation Science at Harvard, Division of Research and Faculty Development](https://swejoblists.com/jobs/research-associate-laboratory-for-innovation-science-at-harvard-division-of-harvard-university-51262?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Boston, MA, United States | 🔴 No | Nov 25 |
 
-Showing the first 1,000 of 2,028 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,028 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,015 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,015 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 

@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-20 14:24 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-20 19:57 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 506 of 2,028 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **56** added in the last 7 days. The other 1,522 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 505 of 2,015 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **56** added in the last 7 days. The other 1,510 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -412,7 +412,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Composio](https://swejoblists.com/company/composio?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Fullstack Engineer, Product Team (New Grad)](https://swejoblists.com/jobs/fullstack-engineer-product-team-new-grad-composio-42717?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | sf | 🟡 Likely | Aug 14 |
 | [Composio](https://swejoblists.com/company/composio?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Forward Deployed Engineer (New Grad)](https://swejoblists.com/jobs/forward-deployed-engineer-new-grad-composio-42716?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | sf | 🟡 Likely | Aug 14 |
 | [Applied Intuition](https://swejoblists.com/company/applied-intuition?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Embedded Software Engineer - New Grad (2027)](https://swejoblists.com/jobs/embedded-software-engineer-new-grad-2027-applied-intuition-42351?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Sunnyvale | 🟡 Likely | Aug 14 |
-| [Applied Intuition](https://swejoblists.com/company/applied-intuition?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - New Grad (2027)](https://swejoblists.com/jobs/software-engineer-new-grad-2027-applied-intuition-42348?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Sunnyvale | 🟡 Likely | Aug 14 |
 | [Baseten](https://swejoblists.com/company/baseten?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - AI Developer Productivity](https://swejoblists.com/jobs/software-engineer-ai-developer-productivity-baseten-50484?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Aug 11 |
 | [Baseten](https://swejoblists.com/company/baseten?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Testing Frameworks](https://swejoblists.com/jobs/software-engineer-testing-frameworks-baseten-50483?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Aug 11 |
 | [Baseten](https://swejoblists.com/company/baseten?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Continuous Delivery](https://swejoblists.com/jobs/software-engineer-continuous-delivery-baseten-50482?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Aug 11 |
