@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-20 19:57 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-20 23:26 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 505 of 2,015 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **56** added in the last 7 days. The other 1,510 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 504 of 2,010 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **56** added in the last 7 days. The other 1,506 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -372,7 +372,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Laminar](https://swejoblists.com/company/laminar?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer - Edge Platform](https://swejoblists.com/jobs/junior-software-engineer-edge-platform-laminar-36232?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Somerville | 🟡 Likely | Sep 24 |
 | [ZipRecruiter](https://swejoblists.com/company/ziprecruiter?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer New Grad - Multiple Teams](https://swejoblists.com/jobs/software-engineer-new-grad-multiple-teams-ziprecruiter-35970?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Santa Monica | 🟡 Likely | Sep 24 |
 | [Perplexity AI](https://swejoblists.com/company/perplexity-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Member of Technical Staff, AI Products (Early Career - Industry)](https://swejoblists.com/jobs/member-of-technical-staff-ai-products-early-career-industry-perplexity-ai-50467?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Sep 23 |
-| [Scale AI](https://swejoblists.com/company/scale-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer New Grad - Public Sector](https://swejoblists.com/jobs/software-engineer-new-grad-public-sector-scale-ai-35638?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | SF | 🟡 Likely | Sep 23 |
 | [AQR Capital Management](https://swejoblists.com/company/aqr-capital-management?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [2027 PhD Summer Associate, Machine Learning Research](https://swejoblists.com/jobs/2027-phd-summer-associate-machine-learning-research-aqr-capital-management-42437?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Greenwich, CT | 🟡 Likely | Sep 22 |
 | [Brunswick Group](https://swejoblists.com/company/brunswick-group?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [AI Engineer](https://swejoblists.com/jobs/ai-engineer-brunswick-group-46550?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Dallas, Texas, United States | 🟡 Likely | Sep 21 |
 | [Jane Street](https://swejoblists.com/company/jane-street?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Teaching Assistant, Academy of Math and Programming (AMP)](https://swejoblists.com/jobs/teaching-assistant-academy-of-math-and-programming-amp-jane-street-43642?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, New York, United States | 🟡 Likely | Sep 21 |
