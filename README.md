@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-22 06:35 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-22 15:48 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 495 of 2,017 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **243 companies**, **57** added in the last 7 days. The other 1,522 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 496 of 2,026 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **243 companies**, **53** added in the last 7 days. The other 1,530 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [NVIDIA](https://swejoblists.com/company/nvidia?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [System Software Engineer New Grad](https://swejoblists.com/jobs/system-software-engineer-new-grad-nvidia-54137?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | United States | 🟡 Likely | 1d |
 | [tastytrade](https://swejoblists.com/company/tastytrade?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-tastytrade-54093?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago | 🟡 Likely | 1d |
 | [Tastylive](https://swejoblists.com/company/tastylive?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-tastylive-54092?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago | 🟡 Likely | 1d |
 | [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Infrastructure Solutions Engineering (AI & Automation)](https://swejoblists.com/jobs/infrastructure-solutions-engineering-ai-automation-syncreon-consulting-54084?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 1d |
