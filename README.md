@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-24 00:11 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-24 08:43 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 495 of 2,025 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **248 companies**, **63** added in the last 7 days. The other 1,530 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 493 of 2,019 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **248 companies**, **63** added in the last 7 days. The other 1,526 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -275,8 +275,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Parallel Web Systems](https://swejoblists.com/company/parallel-web-systems?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Early Career Software Engineer, Developer Experience](https://swejoblists.com/jobs/early-career-software-engineer-developer-experience-parallel-web-systems-51297?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟢 Yes | Nov 25 |
 | [XPENG Motors](https://swejoblists.com/company/xpeng-motors?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Computing Platform (New Graduate)](https://swejoblists.com/jobs/software-engineer-computing-platform-new-graduate-xpeng-motors-51288?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Santa Clara, CA | 🟡 Likely | Nov 25 |
 | [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [ServiceNow Engineering - CMDB (Configuration Management Database) - W](https://swejoblists.com/jobs/servicenow-engineering-cmdb-configuration-management-database-w-syncreon-consulting-51265?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Pittsburgh, PA, United States | 🟡 Likely | Nov 25 |
-| [CodeRabbit](https://swejoblists.com/company/coderabbit?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer New Grad](https://swejoblists.com/jobs/software-engineer-new-grad-coderabbit-51313?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | SF | 🟡 Likely | Nov 25 |
-| [Veeva Systems](https://swejoblists.com/company/veeva-systems?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Software Engineer New Grad](https://swejoblists.com/jobs/associate-software-engineer-new-grad-veeva-systems-51228?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Raleigh | 🟡 Likely | Nov 25 |
 | [webAI](https://swejoblists.com/company/webai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Jr Software Developer](https://swejoblists.com/jobs/jr-software-developer-webai-51221?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Austin | 🟡 Likely | Nov 23 |
 | [WebAI](https://swejoblists.com/company/webai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Jr Software Developer](https://swejoblists.com/jobs/jr-software-developer-webai-51027?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Austin, TX | 🟡 Likely | Nov 23 |
 | [WebAI](https://swejoblists.com/company/webai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Developer](https://swejoblists.com/jobs/junior-software-developer-webai-51046?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Austin | 🟡 Likely | Nov 23 |

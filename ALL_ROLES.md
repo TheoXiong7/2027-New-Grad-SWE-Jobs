@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-24 00:11 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-24 08:43 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,025 open roles** from **674 companies**, **284** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,019 open roles** from **673 companies**, **278** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Anton Paar](https://swejoblists.com/company/anton-paar?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Service Engineer-PI (50012683）](https://swejoblists.com/jobs/service-engineer-pi-50012683-anton-paar-54342?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Shanghai, Shanghai, China | 🟠 Unlikely | 0d |
 | [Soleo Health](https://swejoblists.com/company/soleo-health?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Software Engineer](https://swejoblists.com/jobs/junior-software-engineer-soleo-health-54336?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chesterfield | 🟠 Unlikely | 0d |
 | [Frost](https://swejoblists.com/company/frost?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1 - Financial Crimes](https://swejoblists.com/jobs/software-engineer-1-financial-crimes-frost-54334?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 5 locationsHouston | 🟡 Likely | 1d |
 | [Genuine Parts Company](https://swejoblists.com/company/genuine-parts-company?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1](https://swejoblists.com/jobs/software-engineer-1-genuine-parts-company-54333?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Birmingham | 🟡 Likely | 1d |
@@ -1013,9 +1014,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [EUROPEAN DYNAMICS](https://swejoblists.com/company/european-dynamics?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Java Developer](https://swejoblists.com/jobs/junior-java-developer-european-dynamics-53293?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Athens, Attica, Greece | 🟠 Unlikely | Dec 1 |
 | [EUROPEAN DYNAMICS](https://swejoblists.com/company/european-dynamics?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior IT Support Engineer](https://swejoblists.com/jobs/junior-it-support-engineer-european-dynamics-53292?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Luxembourg | 🟠 Unlikely | Dec 1 |
 | [EUROPEAN DYNAMICS](https://swejoblists.com/company/european-dynamics?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Information Security Consultant](https://swejoblists.com/jobs/junior-information-security-consultant-european-dynamics-53291?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Marousi, Attica, Greece | 🟠 Unlikely | Dec 1 |
-| [EUROPEAN DYNAMICS](https://swejoblists.com/company/european-dynamics?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior DevOps Engineer](https://swejoblists.com/jobs/junior-devops-engineer-european-dynamics-53290?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Athens, Attica, Greece | 🟠 Unlikely | Dec 1 |
 
-Showing the first 1,000 of 2,025 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,025 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,019 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,019 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
