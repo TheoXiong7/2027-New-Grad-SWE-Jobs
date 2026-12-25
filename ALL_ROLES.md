@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-25 05:48 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-25 13:33 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,013 open roles** from **672 companies**, **247** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**2,009 open roles** from **670 companies**, **244** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1015,7 +1015,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Radius Limited](https://swejoblists.com/company/radius-limited?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Graduate C\# Developer](https://swejoblists.com/jobs/graduate-c-developer-radius-limited-51695?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Crewe, England, United Kingdom | 🔴 No | Dec 1 |
 | [bet365](https://swejoblists.com/company/bet365?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Data Scientist](https://swejoblists.com/jobs/data-scientist-bet365-51694?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Stoke-on-Trent, England, United Kingdom | 🟠 Unlikely | Dec 1 |
 
-Showing the first 1,000 of 2,013 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,013 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 2,009 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,009 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
