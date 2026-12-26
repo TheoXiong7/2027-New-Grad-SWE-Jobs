@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-26 18:47 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-26 23:36 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**1,998 open roles** from **675 companies**, **190** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**1,992 open roles** from **674 companies**, **190** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1015,7 +1015,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Western Digital](https://swejoblists.com/company/western-digital?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Data Scientist (AI/ML & Computer Vision)](https://swejoblists.com/jobs/data-scientist-ai-ml-computer-vision-western-digital-51758?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Amphoe Si Maha Phot, Prachin Buri, Thailand | 🟠 Unlikely | Dec 2 |
 | [Affirm](https://swejoblists.com/company/affirm?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1 - Fullstack - Disputes Platform](https://swejoblists.com/jobs/software-engineer-1-fullstack-disputes-platform-affirm-51753?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote in USA | 🟡 Likely | Dec 2 |
 
-Showing the first 1,000 of 1,998 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,998 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 1,992 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,992 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 

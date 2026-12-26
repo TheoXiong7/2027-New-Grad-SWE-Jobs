@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-26 18:47 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-26 23:36 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 493 of 1,998 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **44** added in the last 7 days. The other 1,505 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 492 of 1,992 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **246 companies**, **44** added in the last 7 days. The other 1,500 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -432,7 +432,6 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Charles River Associates (CRA)](https://swejoblists.com/company/charles-river-associates-cra?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [(2027 Bachelor's/​Master's graduates) Cyber & Forensic Technology Consulting Analyst/​Associate](https://swejoblists.com/jobs/2027-bachelor-s-master-s-graduates-cyber-forensic-technology-consulting-analyst-charles-river-associates-cra-42858?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Boston, MA, United States; Chicago, IL, United… | 🟡 Likely | Jul 14 |
 | [DRW](https://swejoblists.com/company/drw?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Quantitative Researcher](https://swejoblists.com/jobs/quantitative-researcher-drw-43087?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, New York City | 🟡 Likely | Jul 13 |
 | [Trexquant](https://swejoblists.com/company/trexquant?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Quantitative Researcher - Early Career (USA)](https://swejoblists.com/jobs/quantitative-researcher-early-career-usa-trexquant-42778?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, New York, United States | 🟡 Likely | Jul 13 |
-| [Akuna Capital](https://swejoblists.com/company/akuna-capital?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Quantitative Researcher](https://swejoblists.com/jobs/junior-quantitative-researcher-akuna-capital-45722?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, IL | 🟢 Yes | Jul 13 |
 | [Akuna Capital](https://swejoblists.com/company/akuna-capital?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Quantitative Developer & Strategist](https://swejoblists.com/jobs/junior-quantitative-developer-strategist-akuna-capital-45721?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, IL | 🟢 Yes | Jul 13 |
 | [Pylon Labs](https://swejoblists.com/company/pylon-labs?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer, New Grad](https://swejoblists.com/jobs/software-engineer-new-grad-pylon-labs-43725?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco | 🟡 Likely | Jul 9 |
 | [Jump Trading](https://swejoblists.com/company/jump-trading?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Campus Systems Engineer (Full-Time)](https://swejoblists.com/jobs/campus-systems-engineer-full-time-jump-trading-43698?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago | 🟡 Likely | Jul 8 |
