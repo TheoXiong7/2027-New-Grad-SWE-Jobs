@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-26 12:51 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-26 18:47 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**2,006 open roles** from **675 companies**, **208** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**1,998 open roles** from **675 companies**, **190** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -366,6 +366,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Roblox](https://swejoblists.com/company/roblox?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [2027 Frontend Software Engineer - Early Career](https://swejoblists.com/jobs/2027-frontend-software-engineer-early-career-roblox-53491?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Mateo | 🔴 No | Dec 16 |
 | [Roblox](https://swejoblists.com/company/roblox?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [2027 Engine Software Engineer - Early Career](https://swejoblists.com/jobs/2027-engine-software-engineer-early-career-roblox-53490?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Mateo | 🔴 No | Dec 16 |
 | [GitHub](https://swejoblists.com/company/github?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I - Managed Identity](https://swejoblists.com/jobs/software-engineer-i-managed-identity-github-53489?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote - USA | 🟡 Likely | Dec 16 |
+| [iManage](https://swejoblists.com/company/imanage?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Applied AI Engineer (2026 or 2027 Grad)](https://swejoblists.com/jobs/applied-ai-engineer-2026-or-2027-grad-imanage-54559?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Chicago, United States | 🔴 No | Dec 15 |
 | [Accenture Federal Services](https://swejoblists.com/company/accenture-federal-services?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Cloud Administrator](https://swejoblists.com/jobs/junior-cloud-administrator-accenture-federal-services-54313?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Hill AFB | 🔴 No | Dec 15 |
 | [Amentum](https://swejoblists.com/company/amentum?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Entry Level Software Engineer](https://swejoblists.com/jobs/entry-level-software-engineer-amentum-54039?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Dahlgren | 🔴 No | Dec 15 |
 | [Robinhood](https://swejoblists.com/company/robinhood?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer](https://swejoblists.com/jobs/software-engineer-robinhood-53742?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Menlo Park | 🟡 Likely | Dec 15 |
@@ -1013,9 +1014,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [Boeing](https://swejoblists.com/company/boeing?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Associate or Experienced](https://swejoblists.com/jobs/software-engineer-associate-or-experienced-boeing-51836?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Seal Beach | 🔴 No | Dec 1 |
 | [Western Digital](https://swejoblists.com/company/western-digital?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Data Scientist (AI/ML & Computer Vision)](https://swejoblists.com/jobs/data-scientist-ai-ml-computer-vision-western-digital-51758?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Amphoe Si Maha Phot, Prachin Buri, Thailand | 🟠 Unlikely | Dec 2 |
 | [Affirm](https://swejoblists.com/company/affirm?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer 1 - Fullstack - Disputes Platform](https://swejoblists.com/jobs/software-engineer-1-fullstack-disputes-platform-affirm-51753?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Remote in USA | 🟡 Likely | Dec 2 |
-| [City of San Francisco](https://swejoblists.com/company/city-of-san-francisco?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [FORWARD DEPLOYED ENGINEER - MAYOR'S OFFICE OF INNOVATION 9976](https://swejoblists.com/jobs/forward-deployed-engineer-mayor-s-office-of-innovation-9976-city-of-san-francisco-51746?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Francisco, CA, United States | 🔴 No | Dec 2 |
 
-Showing the first 1,000 of 2,006 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,006 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 1,998 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,998 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
