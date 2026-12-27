@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-27 13:01 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-27 18:49 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**Showing 488 of 1,970 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **244 companies**, **44** added in the last 7 days. The other 1,482 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**Showing 489 of 1,978 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **245 companies**, **45** added in the last 7 days. The other 1,489 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Signed Talent](https://swejoblists.com/company/signed-talent?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Founding Software Engineer](https://swejoblists.com/jobs/founding-software-engineer-signed-talent-54592?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | 0d |
 | [Ventrilo.ai](https://swejoblists.com/company/ventrilo-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Frontend Engineer](https://swejoblists.com/jobs/frontend-engineer-ventrilo-ai-54461?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Palo Alto | 🟡 Likely | 2d |
 | [Corvus AI](https://swejoblists.com/company/corvus-ai?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer](https://swejoblists.com/jobs/software-engineer-corvus-ai-54460?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🟡 Likely | 2d |
 | [Hewlett Packard Enterprise](https://swejoblists.com/company/hewlett-packard-enterprise?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer I](https://swejoblists.com/jobs/software-engineer-i-hewlett-packard-enterprise-54464?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Sunnyvale | 🟡 Likely | 3d |
