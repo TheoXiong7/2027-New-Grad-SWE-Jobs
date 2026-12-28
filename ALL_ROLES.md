@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-28 06:05 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-28 16:26 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**1,979 open roles** from **675 companies**, **200** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**1,983 open roles** from **675 companies**, **182** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,10 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [ServiceNow Engineering - CMDB (Configuration Management Database) - W2 Position](https://swejoblists.com/jobs/servicenow-engineering-cmdb-configuration-management-database-w2-position-syncreon-consulting-54633?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟠 Unlikely | 0d |
+| [Syncreon Consulting](https://swejoblists.com/company/syncreon-consulting?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Infrastructure Solutions Engineering (AI & Automation)](https://swejoblists.com/jobs/infrastructure-solutions-engineering-ai-automation-syncreon-consulting-54632?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York, NY, United States | 🟡 Likely | 0d |
+| [Meow](https://swejoblists.com/company/meow?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - December 2026 Graduates](https://swejoblists.com/jobs/software-engineer-december-2026-graduates-meow-54631?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | New York City | 🔴 No | 0d |
+| [Netcompany](https://swejoblists.com/company/netcompany?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [DevOps Engineer](https://swejoblists.com/jobs/devops-engineer-netcompany-54616?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Athens, , Greece | 🟠 Unlikely | 0d |
 | [Woven](https://swejoblists.com/company/woven?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [ロボティクスオペレーションズエン​ジニア・Robot PF Software (FY27 インターンシップ)](https://swejoblists.com/jobs/robot-pf-software-fy27-woven-54615?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 東京都中央区 | 🟠 Unlikely | 0d |
 | [Woven](https://swejoblists.com/company/woven?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [リサーチサイエンティスト・Fou​ndation Model, Vision AI（FY27 インターンシップ）](https://swejoblists.com/jobs/foundation-model-vision-ai-fy27-woven-54614?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 東京都中央区 | 🟠 Unlikely | 0d |
 | [Woven](https://swejoblists.com/company/woven?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [データエンジニア・Data and Model Enablement (FY27 インターンシップ)](https://swejoblists.com/jobs/data-and-model-enablement-fy27-woven-54613?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | 東京都中央区 | 🟠 Unlikely | 0d |
@@ -1010,12 +1014,8 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Kernels/CUDA - C++](https://swejoblists.com/jobs/software-engineer-kernels-cuda-c-spacex-51853?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Palo Alto | 🔴 No | Dec 1 |
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Software Engineer - Kernels/CUDA - C++](https://swejoblists.com/jobs/software-engineer-kernels-cuda-c-spacex-51852?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Seattle | 🔴 No | Dec 1 |
 | [Space Dynamics Laboratory](https://swejoblists.com/company/space-dynamics-laboratory?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Embedded Software Engineer](https://swejoblists.com/jobs/embedded-software-engineer-space-dynamics-laboratory-51851?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | North Logan | 🔴 No | Dec 1 |
-| [Skydio](https://swejoblists.com/company/skydio?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Autonomy Software Engineer](https://swejoblists.com/jobs/autonomy-software-engineer-skydio-51850?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | San Mateo | 🟡 Likely | Dec 1 |
-| [Sibylline](https://swejoblists.com/company/sibylline?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Embedded Security Operations Center Operator](https://swejoblists.com/jobs/embedded-security-operations-center-operator-sibylline-51849?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Los Angeles | 🟠 Unlikely | Dec 1 |
-| [Rolls-Royce](https://swejoblists.com/company/rolls-royce?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Test and Measurement Software Engineer](https://swejoblists.com/jobs/test-and-measurement-software-engineer-rolls-royce-51848?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Indianapolis | 🔴 No | Dec 1 |
-| [PowerSchool](https://swejoblists.com/company/powerschool?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Associate Software Engineer](https://swejoblists.com/jobs/associate-software-engineer-powerschool-51847?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Plano | 🟡 Likely | Dec 1 |
 
-Showing the first 1,000 of 1,979 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,979 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 1,983 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,983 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
