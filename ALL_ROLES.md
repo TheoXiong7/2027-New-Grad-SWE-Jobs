@@ -1,12 +1,12 @@
 # 2027 New Grad Software Engineer Jobs: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-29 01:46 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad) (free, no account). Last update: 2026-12-29 09:24 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://github.com/TheoXiong7/Summer-2027-SWE-Internships).
 
-**1,994 open roles** from **679 companies**, **179** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+**1,988 open roles** from **678 companies**, **176** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1015,7 +1015,7 @@ Looking for internships? See [TheoXiong7/Summer-2027-SWE-Internships](https://gi
 | [AECOM](https://swejoblists.com/company/aecom?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Engineer - Bridges & Structures (Asystent Projektanta Mostów i Konstrukcji)](https://swejoblists.com/jobs/junior-engineer-bridges-structures-asystent-projektanta-mostow-i-konstrukcji-aecom-51770?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Warszawa, , Poland | 🟠 Unlikely | Dec 2 |
 | [AECOM](https://swejoblists.com/company/aecom?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | [Junior Engineer - Bridges & Structures (Asystent Projektanta Mostów i Konstrukcji)](https://swejoblists.com/jobs/junior-engineer-bridges-structures-asystent-projektanta-mostow-i-konstrukcji-aecom-51769?utm_source=github&utm_medium=readme&utm_campaign=new-grad) | Kraków, Lesser Poland Voivodeship, Poland | 🟠 Unlikely | Dec 2 |
 
-Showing the first 1,000 of 1,994 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,994 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
+Showing the first 1,000 of 1,988 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 1,988 open roles on [swejoblists.com/?type=full-time](https://swejoblists.com/?type=full-time&utm_source=github&utm_medium=readme&utm_campaign=new-grad).
 
 ---
 
